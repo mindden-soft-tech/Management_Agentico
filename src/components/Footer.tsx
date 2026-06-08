@@ -34,7 +34,6 @@ export default function Footer() {
               {brand.name} · {brand.product}
             </span>
           </div>
-          <p>{brand.internalNote}</p>
         </div>
       </div>
     </footer>
